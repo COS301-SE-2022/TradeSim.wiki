@@ -12,7 +12,8 @@ The purpose of the following documentation is to provide an overview of the Trad
 
 
 ## SRS document
-[SRS_AiPi.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8673717/SRS_AiPi.pdf)
+[SRS_AiPi.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8680875/SRS_AiPi.pdf)
+
 
 Overleaf link: [https://www.overleaf.com/read/hpfwzjkwsynx](https://www.overleaf.com/read/hpfwzjkwsynx)
 
