@@ -55,7 +55,9 @@ Overleaf link: [https://www.overleaf.com/read/hpfwzjkwsynx](https://www.overleaf
 ***
 
 ## Use-Case Diagram
-> > ![tender_3](https://user-images.githubusercontent.com/93087406/167958302-0c68acf7-b1af-4ce1-a3ba-f5844443e0b3.png) 
+> > 
+![tradesim](https://user-images.githubusercontent.com/93087406/168151054-81663d33-bdc7-4b28-9993-7874ecfa1631.png)
+
 
 
 ## Non-Functional Requirements
