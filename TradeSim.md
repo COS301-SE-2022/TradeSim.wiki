@@ -12,7 +12,8 @@ The purpose of the following documentation is to provide an overview of the Trad
 
 
 ## SRS document
-[SRS_AiPi.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8680875/SRS_AiPi.pdf)
+[SRS_AiPi-2.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8863747/SRS_AiPi-2.pdf)
+
 
 
 Overleaf link: [https://www.overleaf.com/read/hpfwzjkwsynx](https://www.overleaf.com/read/hpfwzjkwsynx)
@@ -56,7 +57,8 @@ Overleaf link: [https://www.overleaf.com/read/hpfwzjkwsynx](https://www.overleaf
 
 ## Use-Case Diagram
 > > 
-![tradesim](https://user-images.githubusercontent.com/93087406/168151054-81663d33-bdc7-4b28-9993-7874ecfa1631.png)
+![ucase](https://user-images.githubusercontent.com/93087406/172677383-9206d793-9959-44ea-809e-7cc25bd0a784.png)
+
 
 
 
