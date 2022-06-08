@@ -73,5 +73,7 @@ Overleaf link: [https://www.overleaf.com/read/hpfwzjkwsynx](https://www.overleaf
 > > All the features of the TradeSim system must function as expected according to the information and requirements given by the project owners.
 
 ## JSON Formatting
-[JSON_Format.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8854644/JSON_Format.pdf)
+
+[JSON_Format.pdf](https://github.com/COS301-SE-2022/TradeSim/files/8859559/JSON_Format.pdf)
+
 
