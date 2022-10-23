@@ -19,7 +19,7 @@ About: My name is Regan Shen. I was born on December 1st 2001 in westville, Durb
 ![regan1](https://user-images.githubusercontent.com/93085916/197404270-bd73d0a7-46c2-4502-bf14-f188f5e707a2.jpg)
 
 <b> Michael Viljoen: </b> <br>
-About: I am a year student at UP studying Bsc Computer Science, over the years I have had the opportunity to learnt multiple languages including C++, Java, Python, JavaScript, PHP and more.<br>
+About: I am a 3rd year student at UP studying Bsc Computer Science, over the years I have had the opportunity to learn multiple languages including C++, Java, Python, JavaScript, PHP and more.<br>
 [![Linkedin-Logo1](https://user-images.githubusercontent.com/93085916/197403271-3c6e07ef-64a9-456e-986d-004399535a3b.png)](https://www.linkedin.com/in/michael-viljoen-bb873923a)[![GitHub1](https://user-images.githubusercontent.com/93085916/197403661-72316ed5-241e-4664-95ad-4c099f8f50b3.png)](https://github.com/MichaelViljoen)
 
 ![mike](https://user-images.githubusercontent.com/93085916/197404361-6253d1d2-afd0-474b-9d9a-c701847df578.jpg)
