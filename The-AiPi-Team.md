@@ -3,6 +3,8 @@
 <b> Rachel Hamilton: </b> <br>
 About: My name is Rachel Hamilton, I am a 3rd year BSC Computer Science student. I consider myself a person with good leadership skills. I have experience in coding in multiple languages. I have a huge interest in software development and I particularly enjoy working on the frontend. I am always eager to learn and consider myself as an independent thinker. <br>
 
+<img src="https://user-images.githubusercontent.com/16319829/81180309-2b51f000-8fee-11ea-8a78-ddfe8c3412a7.png" width="150" height="280">
+
 [![Linkedin-Logo](https://user-images.githubusercontent.com/93085916/197402697-509b1760-1de3-4fa6-90ab-b150214946ff.png)](www.linkedin.com/in/rachel-hamilton-a39382234)
 
 LinkedIn profile link: www.linkedin.com/in/rachel-hamilton-a39382234
