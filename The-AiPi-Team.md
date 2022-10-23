@@ -2,7 +2,7 @@
 
 <b> Rachel Hamilton: </b> <br>
 About: My name is Rachel Hamilton, I am a 3rd year BSC Computer Science student. I consider myself a person with good leadership skills. I have experience in coding in multiple languages. I have a huge interest in software development and I particularly enjoy working on the frontend. I am always eager to learn and consider myself as an independent thinker. <br>
-![Linkedin-Logo](https://user-images.githubusercontent.com/93085916/197402697-509b1760-1de3-4fa6-90ab-b150214946ff.png)
+![Linkedin-Logo](https://user-images.githubusercontent.com/93085916/197402697-509b1760-1de3-4fa6-90ab-b150214946ff.png | width=25)(www.linkedin.com/in/rachel-hamilton-a39382234)
 LinkedIn profile link: www.linkedin.com/in/rachel-hamilton-a39382234
 
 <b> Sean Nkosi: </b> <br>
