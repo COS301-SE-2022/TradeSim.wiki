@@ -14,4 +14,6 @@
 
 * [Aligned Architectural design to the completed system](https://github.com/COS301-SE-2022/TradeSim/files/9668921/Architectural.Structural.Design.Requirements.pdf)
 
+* [Demo 4 video](https://drive.google.com/file/d/1edf1PtzHs19calGfwro--xB_zwp-Vngz/view?usp=sharing)
+
 
