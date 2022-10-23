@@ -4,6 +4,7 @@
 About: My name is Rachel Hamilton, I am a 3rd year BSC Computer Science student. I consider myself a person with good leadership skills. I have experience in coding in multiple languages. I have a huge interest in software development and I particularly enjoy working on the frontend. I am always eager to learn and consider myself as an independent thinker. <br>
 [![Linkedin-Logo1](https://user-images.githubusercontent.com/93085916/197403271-3c6e07ef-64a9-456e-986d-004399535a3b.png)](https://www.linkedin.com/in/rachel-hamilton-a39382234)[![GitHub1](https://user-images.githubusercontent.com/93085916/197403661-72316ed5-241e-4664-95ad-4c099f8f50b3.png)](https://github.com/rachhamiltonn)
 
+![rachel](https://user-images.githubusercontent.com/93085916/197406445-13376be4-389f-4fa5-a146-a704b575a082.jpg)
 
 <b> Sean Nkosi: </b> <br>
 About: I am a BIT student who is a full stack developer and enjoy learning new frameworks. In my free time if I’m not sleeping I'm eating and if I'm not eating I'm playing sports.<br>
