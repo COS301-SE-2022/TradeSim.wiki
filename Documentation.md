@@ -1,10 +1,10 @@
-* [SRS](https://github.com/COS301-SE-2022/TradeSim/files/9668915/SRS_AiPi-4.pdf)
+* [SRS Document](https://github.com/COS301-SE-2022/TradeSim/files/9668915/SRS_AiPi-4.pdf)
 
 * [Coding Conventions](https://github.com/COS301-SE-2022/TradeSim/files/9668882/CodingConventions.pdf)
 
 * [Testing Policy](https://github.com/COS301-SE-2022/TradeSim/files/9669232/Testing.policy.pdf)
 
-* [Project Managemen](https://github.com/COS301-SE-2022/TradeSim/projects?type=classic)
+* [Project Management](https://github.com/COS301-SE-2022/TradeSim/projects?type=classic)
 
 * [User Manual](https://github.com/COS301-SE-2022/TradeSim/files/9678938/User.Manual.pdf)
 
