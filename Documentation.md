@@ -12,7 +12,8 @@
 
 * [Deployment Diagram](https://user-images.githubusercontent.com/93087406/192887957-e89f29c5-be7e-455e-a7cf-21da7744debb.png)
 
-* [Aligned Architectural design to the completed system]()
+* [Aligned Architectural design to the completed system](https://github.com/COS301-SE-2022/TradeSim/files/9856081/AiPi_architectural.pdf)
+
 
 * [Demo 4 video](https://drive.google.com/file/d/1edf1PtzHs19calGfwro--xB_zwp-Vngz/view?usp=sharing)
 
